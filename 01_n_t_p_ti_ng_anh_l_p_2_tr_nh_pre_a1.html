@@ -1,0 +1,1748 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đề 01 · Ôn tập tiếng Anh lớp 2 · Trình độ PRE-A1</title>
+  <style>
+    /* ==========================================================================
+       THIẾT LẬP BIẾN MÀU & PHÔNG CHỮ (THÂN THIỆN VỚI HỌC SINH TIỂU HỌC)
+       ========================================================================== */
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #dbeafe;
+      --secondary: #10b981;
+      --secondary-light: #d1fae5;
+      --accent: #f59e0b;
+      --accent-light: #fef3c7;
+      --danger: #ef4444;
+      --danger-light: #fee2e2;
+      --bg-page: #f0f9ff;
+      --bg-card: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border: #cbd5e1;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+      --font: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    button, input, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       MÀN HÌNH BẮT ĐẦU (START SCREEN)
+       ========================================================================== */
+    .start-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 92vh;
+      padding: 16px;
+    }
+
+    .start-card {
+      background: var(--bg-card);
+      width: 100%;
+      max-width: 680px;
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      border: 3px solid var(--primary-light);
+    }
+
+    .start-badge {
+      display: inline-block;
+      background: var(--accent-light);
+      color: #b45309;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .start-card h1 {
+      font-size: 1.75rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .start-subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    .info-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 0.92rem;
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--primary-dark);
+      margin-bottom: 2px;
+    }
+
+    .structure-list {
+      text-align: left;
+      background: #eff6ff;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.93rem;
+      border-left: 5px solid var(--primary);
+    }
+
+    .structure-list h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+
+    .structure-list ul {
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .name-input-group {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .name-input-group label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .name-input-group input {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 1.05rem;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .name-input-group input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: transform 0.12s, background-color 0.2s, box-shadow 0.2s;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-success {
+      background: var(--secondary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.28);
+    }
+
+    .btn-success:hover {
+      background: #059669;
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--text-main);
+      border: 2px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+      border-color: #94a3b8;
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+    }
+
+    .btn-danger:hover {
+      background: #dc2626;
+    }
+
+    .btn-lg {
+      width: 100%;
+      padding: 15px;
+      font-size: 1.15rem;
+    }
+
+    .error-msg {
+      color: var(--danger);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-top: 6px;
+      display: none;
+    }
+
+    /* ==========================================================================
+       THANH HEADER KHI LÀM BÀI (EXAM HEADER)
+       ========================================================================== */
+    .exam-header {
+      background: var(--bg-card);
+      border-bottom: 2px solid var(--primary-light);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .exam-header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .header-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+    }
+
+    .header-student {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .timer-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 1.25rem;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 2px solid #93c5fd;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timer-box.warning {
+      background: var(--danger-light);
+      color: var(--danger);
+      border-color: var(--danger);
+      animation: pulseRed 1s infinite;
+    }
+
+    @keyframes pulseRed {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    /* ==========================================================================
+       BỐ CỤC LÀM BÀI (EXAM LAYOUT: MAIN + SIDEBAR PHIẾU 70 CÂU)
+       ========================================================================== */
+    .exam-layout {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 20px;
+      align-items: start;
+      margin-top: 18px;
+      margin-bottom: 40px;
+    }
+
+    .question-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      border: 2px solid #e2e8f0;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .badges-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .badge-part {
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .badge-lvl-1 {
+      background: var(--secondary-light);
+      color: #065f46;
+    }
+
+    .badge-lvl-2 {
+      background: var(--accent-light);
+      color: #92400e;
+    }
+
+    .badge-lvl-3 {
+      background: #fce7f3;
+      color: #9d174d;
+    }
+
+    .q-number-label {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+    }
+
+    .q-prompt {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      line-height: 1.45;
+    }
+
+    .q-visual {
+      background: #f8fafc;
+      border: 2px dashed #cbd5e1;
+      border-radius: var(--radius-md);
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .q-emoji {
+      font-size: 4.5rem;
+      line-height: 1.2;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .q-visual-caption {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #475569;
+      letter-spacing: 0.04em;
+    }
+
+    /* TRÌNH PHÁT ÂM THANH WEB SPEECH API */
+    .audio-panel {
+      background: #eff6ff;
+      border: 2px solid #bfdbfe;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .audio-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .btn-audio {
+      padding: 9px 16px;
+      font-size: 0.92rem;
+      border-radius: 999px;
+      border: none;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.1s;
+    }
+
+    .btn-audio:active {
+      transform: scale(0.95);
+    }
+
+    .btn-play {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-slow {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-stop {
+      background: #64748b;
+      color: #fff;
+    }
+
+    .audio-bar-track {
+      width: 100%;
+      height: 10px;
+      background: #dbeafe;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .audio-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      border-radius: 999px;
+      transition: width 0.25s linear;
+    }
+
+    .audio-status {
+      font-size: 0.85rem;
+      color: var(--primary-dark);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    /* ĐÁP ÁN TRẮC NGHIỆM (A, B, C, D) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      padding: 15px 16px;
+      background: #fff;
+      border: 2px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-size: 1.05rem;
+      color: var(--text-main);
+    }
+
+    .option-btn:hover {
+      border-color: var(--primary);
+      background: #f8fafc;
+    }
+
+    .option-btn.selected {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      font-weight: 700;
+    }
+
+    .option-letter {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: var(--text-main);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .option-btn.selected .option-letter {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Ô NHẬP TỰ LUẬN (VIẾT TỪ / NÓI) */
+    .text-answer-box {
+      margin-bottom: 24px;
+    }
+
+    .text-answer-box label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+
+    .text-answer-input {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 1.1rem;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      outline: none;
+    }
+
+    .text-answer-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+
+    .speaking-hint {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+      background: #f8fafc;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--secondary);
+    }
+
+    /* NÚT ĐIỀU HƯỚNG CÂU HỎI */
+    .nav-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* SIDEBAR PHIẾU 70 CÂU HỎI */
+    .sidebar-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      border: 2px solid #e2e8f0;
+      position: sticky;
+      top: 86px;
+    }
+
+    .sidebar-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .progress-summary {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .question-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .q-pill {
+      aspect-ratio: 1;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.12s;
+    }
+
+    .q-pill:hover {
+      border-color: var(--primary);
+    }
+
+    .q-pill.answered {
+      background: var(--primary-light);
+      border-color: #60a5fa;
+      color: var(--primary-dark);
+    }
+
+    .q-pill.current {
+      border: 2.5px solid var(--primary-dark);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+      transform: scale(1.06);
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .legend-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 4px;
+      border: 1px solid #cbd5e1;
+      display: inline-block;
+    }
+
+    /* ==========================================================================
+       HỘP THOẠI XÁC NHẬN NỘP BÀI (MODAL)
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      max-width: 440px;
+      width: 100%;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .modal-box h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    .modal-box p {
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      font-size: 1rem;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    /* ==========================================================================
+       MÀN HÌNH KẾT QUẢ (RESULT SCREEN)
+       ========================================================================== */
+    .result-hero {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      margin: 20px 0;
+      border: 3px solid var(--primary-light);
+    }
+
+    .score-circle {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 16px auto;
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+    }
+
+    .score-value {
+      font-size: 2.6rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .score-label {
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+
+    .stat-box {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+    }
+
+    .stat-correct { background: var(--secondary-light); color: #065f46; }
+    .stat-wrong { background: var(--danger-light); color: #991b1b; }
+    .stat-blank { background: #f1f5f9; color: #475569; }
+
+    .stat-num {
+      font-size: 1.6rem;
+      display: block;
+    }
+
+    .level-breakdown {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+
+    .level-chip {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .utility-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin: 24px 0 14px;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .review-list {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      border: 2px solid #e2e8f0;
+      border-left: 6px solid #cbd5e1;
+    }
+
+    .review-card.is-correct { border-left-color: var(--secondary); }
+    .review-card.is-wrong { border-left-color: var(--danger); }
+    .review-card.is-blank { border-left-color: #94a3b8; }
+
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .review-status {
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .status-correct { background: var(--secondary-light); color: #065f46; }
+    .status-wrong { background: var(--danger-light); color: #991b1b; }
+    .status-blank { background: #e2e8f0; color: #334155; }
+
+    .review-answers {
+      background: #f8fafc;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      margin: 10px 0;
+      font-size: 0.96rem;
+    }
+
+    .review-explain {
+      font-size: 0.94rem;
+      color: #334155;
+      background: #eff6ff;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      z-index: 200;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE & IN ẤN (MEDIA QUERIES)
+       ========================================================================== */
+    @media (max-width: 900px) {
+      .exam-layout {
+        grid-template-columns: 1fr;
+      }
+      .sidebar-card {
+        position: static;
+      }
+      .question-grid {
+        grid-template-columns: repeat(10, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .question-grid {
+        grid-template-columns: repeat(7, 1fr);
+      }
+      .stats-row {
+        grid-template-columns: 1fr;
+      }
+      .start-card {
+        padding: 24px 18px;
+      }
+      .question-card {
+        padding: 18px 16px;
+      }
+      .q-emoji {
+        font-size: 3.6rem;
+      }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .result-hero, .review-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================= 1. MÀN HÌNH BẮT ĐẦU ======================= -->
+  <section id="start-screen" class="start-wrapper">
+    <div class="start-card">
+      <div class="start-badge">🌟 Theo Thông tư 27/2020/TT-BGDĐT · Tiếng Anh lớp 2</div>
+      <h1>Đề 01 · Ôn tập tiếng Anh lớp 2<br>Trình độ PRE-A1</h1>
+      <p class="start-subtitle">Bài thi thử trực tuyến giúp các em ôn tập toàn diện 4 kỹ năng: Nghe, Đọc, Viết, Nói.</p>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>📝 Số lượng câu hỏi</strong>
+          70 câu (Trắc nghiệm & Tự luận ngắn)
+        </div>
+        <div class="info-box">
+          <strong>⏱️ Thời gian làm bài</strong>
+          40 phút (có đồng hồ đếm ngược)
+        </div>
+        <div class="info-box">
+          <strong>🎯 Tỉ lệ 3 mức độ (TT27)</strong>
+          Mức 1: 35 câu (50%) · Mức 2: 21 câu (30%) · Mức 3: 14 câu (20%)
+        </div>
+        <div class="info-box">
+          <strong>🔊 Hỗ trợ âm thanh</strong>
+          Giọng đọc tiếng Anh tự động trực tiếp trên trình duyệt
+        </div>
+      </div>
+
+      <div class="structure-list">
+        <h3>Cấu trúc đề thi:</h3>
+        <ul>
+          <li><strong>Phần 1 (Câu 1–20):</strong> Nghe hiểu – Có nút <em>Nghe</em>, <em>Nghe chậm</em>, <em>Dừng</em> và thanh trình phát.</li>
+          <li><strong>Phần 2 (Câu 21–40):</strong> Đọc hiểu – Nhìn hình chọn từ và ghép câu phù hợp.</li>
+          <li><strong>Phần 3 (Câu 41–55):</strong> Viết – Điền chữ cái còn thiếu và viết từ vựng đơn giản.</li>
+          <li><strong>Phần 4 (Câu 56–70):</strong> Nói – Giao tiếp chào hỏi, chỉ và nói theo tranh (có nghe mẫu).</li>
+        </ul>
+      </div>
+
+      <div class="name-input-group">
+        <label for="student-name">Họ và tên học sinh:</label>
+        <input type="text" id="student-name" placeholder="Ví dụ: Nguyễn Minh An - Lớp 2A1" autocomplete="off">
+        <div id="name-error" class="error-msg">⚠️ Em hãy nhập họ và tên trước khi bắt đầu làm bài nhé!</div>
+      </div>
+
+      <button id="btn-start" class="btn btn-primary btn-lg">🚀 Bắt đầu làm bài</button>
+    </div>
+  </section>
+
+  <!-- ======================= 2. MÀN HÌNH LÀM BÀI ======================= -->
+  <section id="exam-screen" class="hidden">
+    <header class="exam-header no-print">
+      <div class="exam-header-inner">
+        <div>
+          <div class="header-title">Đề 01 · Tiếng Anh lớp 2 (PRE-A1)</div>
+          <div class="header-student">Thí sinh: <strong id="display-student-name"></strong></div>
+        </div>
+        <div id="timer-box" class="timer-box" aria-live="polite">
+          <span>⏱️</span>
+          <span id="timer-text">40:00</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container exam-layout">
+      <!-- Khu vực câu hỏi hiện tại -->
+      <div class="question-card">
+        <div class="q-meta">
+          <div class="badges-group">
+            <span id="q-part-badge" class="badge badge-part">Phần 1: Nghe hiểu</span>
+            <span id="q-level-badge" class="badge badge-lvl-1">Mức 1: Nhận biết</span>
+          </div>
+          <span id="q-number-label" class="q-number-label">Câu 1 / 70</span>
+        </div>
+
+        <div id="q-prompt" class="q-prompt">Nội dung câu hỏi...</div>
+
+        <!-- Khung hình minh họa emoji -->
+        <div id="q-visual" class="q-visual hidden">
+          <span id="q-emoji" class="q-emoji">🍎</span>
+          <div id="q-visual-caption" class="q-visual-caption"></div>
+        </div>
+
+        <!-- Trình phát âm thanh (Web Speech API) -->
+        <div id="audio-panel" class="audio-panel hidden">
+          <div class="audio-controls">
+            <button type="button" id="btn-audio-play" class="btn-audio btn-play">🔊 Nghe</button>
+            <button type="button" id="btn-audio-slow" class="btn-audio btn-slow">🐢 Nghe chậm</button>
+            <button type="button" id="btn-audio-stop" class="btn-audio btn-stop">⏹️ Dừng</button>
+          </div>
+          <div class="audio-bar-track">
+            <div id="audio-bar-fill" class="audio-bar-fill"></div>
+          </div>
+          <div id="audio-status" class="audio-status">Bấm nút "Nghe" để phát âm thanh tiếng Anh.</div>
+        </div>
+
+        <!-- Khu vực chọn đáp án trắc nghiệm -->
+        <div id="options-container" class="options-grid"></div>
+
+        <!-- Khu vực nhập đáp án tự luận (Viết / Nói) -->
+        <div id="text-answer-container" class="text-answer-box hidden">
+          <label for="text-answer-input">Câu trả lời của em:</label>
+          <input type="text" id="text-answer-input" class="text-answer-input" placeholder="Gõ đáp án bằng tiếng Anh tại đây...">
+          <div id="speaking-hint" class="speaking-hint hidden"></div>
+        </div>
+
+        <!-- Điều hướng câu trước / câu tiếp / nộp bài -->
+        <div class="nav-actions">
+          <button type="button" id="btn-prev" class="btn btn-outline">⬅️ Câu trước</button>
+          <button type="button" id="btn-next" class="btn btn-primary">Câu tiếp ➡️</button>
+          <button type="button" id="btn-submit-inline" class="btn btn-success">📤 Nộp bài</button>
+        </div>
+      </div>
+
+      <!-- Sidebar Phiếu 70 câu hỏi -->
+      <aside class="sidebar-card">
+        <div class="sidebar-title">
+          <span>📋 Phiếu 70 câu hỏi</span>
+        </div>
+        <div id="progress-summary" class="progress-summary">Đã làm: 0 / 70 câu</div>
+        <div id="question-grid" class="question-grid"></div>
+        <div class="legend">
+          <span class="legend-item"><span class="legend-dot" style="background:#fff;"></span> Chưa làm</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#dbeafe;border-color:#60a5fa;"></span> Đã chọn</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#fff;border:2px solid #1d4ed8;"></span> Đang xem</span>
+        </div>
+        <button type="button" id="btn-submit-side" class="btn btn-success btn-lg">📤 Nộp bài</button>
+      </aside>
+    </main>
+  </section>
+
+  <!-- ======================= 3. MÀN HÌNH KẾT QUẢ ======================= -->
+  <section id="result-screen" class="hidden container">
+    <div class="result-hero">
+      <div class="start-badge">🎉 Hoàn thành bài thi</div>
+      <h2 id="result-student-heading" style="color: var(--primary-dark); font-size: 1.5rem;">Kết quả của học sinh</h2>
+      <p id="result-time-info" style="color: var(--text-muted); margin-top: 4px;"></p>
+
+      <div class="score-circle">
+        <span id="score-value" class="score-value">0.0</span>
+        <span class="score-label">điểm / 10</span>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box stat-correct">
+          <span id="stat-correct" class="stat-num">0</span>
+          Câu đúng
+        </div>
+        <div class="stat-box stat-wrong">
+          <span id="stat-wrong" class="stat-num">0</span>
+          Câu sai
+        </div>
+        <div class="stat-box stat-blank">
+          <span id="stat-blank" class="stat-num">0</span>
+          Bỏ trống
+        </div>
+      </div>
+
+      <div id="level-breakdown" class="level-breakdown"></div>
+
+      <div class="utility-buttons no-print">
+        <button type="button" id="btn-download" class="btn btn-primary">💾 Tải kết quả gửi cô (.txt)</button>
+        <button type="button" id="btn-copy" class="btn btn-outline">📋 Sao chép kết quả</button>
+        <button type="button" id="btn-print" class="btn btn-outline">🖨️ In phần chữa bài</button>
+        <button type="button" id="btn-retry" class="btn btn-success">🔄 Làm lại bài</button>
+      </div>
+    </div>
+
+    <div class="filter-bar no-print">
+      <h3 style="color: var(--primary-dark);">Chi tiết đáp án & lời giải</h3>
+      <div class="filter-group">
+        <button type="button" id="filter-all" class="btn btn-primary">Xem tất cả câu (70)</button>
+        <button type="button" id="filter-wrong" class="btn btn-outline">Xem câu sai / bỏ trống</button>
+      </div>
+    </div>
+
+    <div id="review-list" class="review-list"></div>
+  </section>
+
+  <!-- ======================= MODAL XÁC NHẬN NỘP BÀI ======================= -->
+  <div id="confirm-modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <h3>Xác nhận nộp bài?</h3>
+      <p id="confirm-message">Em có chắc chắn muốn nộp bài không?</p>
+      <div class="modal-actions">
+        <button type="button" id="btn-modal-cancel" class="btn btn-outline">Làm tiếp</button>
+        <button type="button" id="btn-modal-confirm" class="btn btn-success">Nộp bài ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast thông báo nhỏ -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    /* ==========================================================================
+       DỮ LIỆU 70 CÂU HỎI TIẾNG ANH LỚP 2 (CHUẨN THÔNG TƯ 27)
+       - Mức 1 (Nhận biết): 35 câu (50%)
+       - Mức 2 (Kết nối):   21 câu (30%)
+       - Mức 3 (Vận dụng):  14 câu (20%)
+       ========================================================================== */
+    const QUESTIONS = [
+      // --- PHẦN 1: NGHE HIỂU (CÂU 1–20) ---
+      { id: 1, part: 1, level: 1, type: "mcq", audio: "P, P, pizza", prompt: "Nghe và chọn âm đầu đúng cho từ em nghe được.", visual: "🍕", options: ["/p/ (p)", "/b/ (b)", "/k/ (k)", "/d/ (d)"], answer: 0, explain: "Từ 'pizza' bắt đầu bằng âm /p/ (chữ p)." },
+      { id: 2, part: 1, level: 1, type: "mcq", audio: "K, K, kite", prompt: "Nghe và chọn âm đầu đúng cho từ em nghe được.", visual: "🪁", options: ["/s/ (s)", "/k/ (k)", "/m/ (m)", "/p/ (p)"], answer: 1, explain: "Từ 'kite' (con diều) bắt đầu bằng âm /k/ (chữ k)." },
+      { id: 3, part: 1, level: 1, type: "mcq", audio: "S, S, sun", prompt: "Nghe và chọn âm đầu đúng cho từ em nghe được.", visual: "☀️", options: ["/t/ (t)", "/b/ (b)", "/s/ (s)", "/c/ (c)"], answer: 2, explain: "Từ 'sun' (mặt trời) bắt đầu bằng âm /s/ (chữ s)." },
+      { id: 4, part: 1, level: 1, type: "mcq", audio: "B, B, ball", prompt: "Nghe và chọn âm đầu đúng cho từ em nghe được.", visual: "⚽", options: ["/p/ (p)", "/m/ (m)", "/d/ (d)", "/b/ (b)"], answer: 3, explain: "Từ 'ball' (quả bóng) bắt đầu bằng âm /b/ (chữ b)." },
+      { id: 5, part: 1, level: 1, type: "mcq", audio: "C, C, cake", prompt: "Nghe và chọn âm đầu đúng cho từ em nghe được.", visual: "🎂", options: ["/k/ (c)", "/s/ (s)", "/n/ (n)", "/f/ (f)"], answer: 0, explain: "Từ 'cake' (bánh kem) bắt đầu bằng chữ c đọc là âm /k/." },
+      { id: 6, part: 1, level: 1, type: "mcq", audio: "D, D, duck", prompt: "Nghe và chọn âm đầu đúng cho từ em nghe được.", visual: "🦆", options: ["/b/ (b)", "/d/ (d)", "/p/ (p)", "/t/ (t)"], answer: 1, explain: "Từ 'duck' (con vịt) bắt đầu bằng âm /d/ (chữ d)." },
+      { id: 7, part: 1, level: 1, type: "mcq", audio: "A tiger", prompt: "Nghe và chọn con vật đúng.", options: ["🐱 cat", "🐶 dog", "🐯 tiger", "🐻 bear"], answer: 2, explain: "'A tiger' nghĩa là một con hổ." },
+      { id: 8, part: 1, level: 1, type: "mcq", audio: "Pasta", prompt: "Nghe và chọn món ăn đúng.", options: ["🍚 rice", "🍞 bread", "🍕 pizza", "🍝 pasta"], answer: 3, explain: "'Pasta' nghĩa là mì Ý." },
+      { id: 9, part: 1, level: 1, type: "mcq", audio: "A kite", prompt: "Nghe và chọn đồ chơi đúng.", options: ["🪁 kite", "🚲 bike", "🚗 car", "⚽ ball"], answer: 0, explain: "'A kite' nghĩa là một cái diều." },
+      { id: 10, part: 1, level: 1, type: "mcq", audio: "Milk", prompt: "Nghe và chọn đồ uống đúng.", options: ["💧 water", "🥛 milk", "🧃 juice", "🍵 tea"], answer: 1, explain: "'Milk' nghĩa là sữa." },
+      { id: 11, part: 1, level: 1, type: "mcq", audio: "A bike", prompt: "Nghe và chọn phương tiện đúng.", options: ["🚌 bus", "🚗 car", "🚲 bike", "✈️ plane"], answer: 2, explain: "'A bike' nghĩa là một chiếc xe đạp." },
+      { id: 12, part: 1, level: 1, type: "mcq", audio: "A rainbow", prompt: "Nghe và chọn hình ảnh đúng.", options: ["⭐ star", "🌙 moon", "☁️ cloud", "🌈 rainbow"], answer: 3, explain: "'A rainbow' nghĩa là cầu vồng." },
+      { id: 13, part: 1, level: 2, type: "mcq", audio: "I like popcorn.", prompt: "Nghe và chọn câu đúng.", options: ["I like popcorn.", "I like pizza.", "I like pasta.", "I like apples."], answer: 0, explain: "Câu nghe được là 'I like popcorn.' (Mình thích bỏng ngô)." },
+      { id: 14, part: 1, level: 2, type: "mcq", audio: "He is riding a bike.", prompt: "Nghe và chọn câu đúng.", options: ["He is flying a kite.", "He is riding a bike.", "He is playing football.", "He is reading a book."], answer: 1, explain: "'He is riding a bike.' nghĩa là bạn ấy đang đi xe đạp." },
+      { id: 15, part: 1, level: 2, type: "mcq", audio: "There are fourteen pencils.", prompt: "Nghe và chọn số lượng bút chì đúng.", options: ["12 pencils", "13 pencils", "14 pencils", "15 pencils"], answer: 2, explain: "'Fourteen' là số 14." },
+      { id: 16, part: 1, level: 2, type: "mcq", audio: "It is a square.", prompt: "Nghe và chọn hình dạng đúng.", options: ["⭕ circle", "🔺 triangle", "⭐ star", "⬛ square"], answer: 3, explain: "'Square' nghĩa là hình vuông." },
+      { id: 17, part: 1, level: 2, type: "mcq", audio: "Look at the sea.", prompt: "Nghe và chọn nơi chốn đúng.", options: ["🌊 sea", "🏞️ river", "🌳 park", "🏫 school"], answer: 0, explain: "'The sea' nghĩa là biển." },
+      { id: 18, part: 1, level: 2, type: "mcq", audio: "What is this? It is a tent.", prompt: "Nghe và chọn đồ vật được nhắc tới.", options: ["🛏️ bed", "⛺ tent", "🪑 chair", "🚪 door"], answer: 1, explain: "'A tent' nghĩa là cái lều." },
+      { id: 19, part: 1, level: 3, type: "mcq", audio: "I can see a monkey in the tree.", prompt: "Nghe kỹ và trả lời: Bạn nhỏ nhìn thấy con vật gì?", options: ["A tiger", "A dog", "A monkey", "A cat"], answer: 2, explain: "'I can see a monkey in the tree.' → Nhìn thấy con khỉ trên cây." },
+      { id: 20, part: 1, level: 3, type: "mcq", audio: "Do you like jelly? No, I don't. I like yogurt.", prompt: "Nghe kỹ và trả lời: Bạn ấy thích ăn món gì?", options: ["Jelly", "Bread", "Cake", "Yogurt"], answer: 3, explain: "Bạn ấy nói không thích thạch (jelly) mà thích sữa chua (yogurt)." },
+
+      // --- PHẦN 2: ĐỌC HIỂU (CÂU 21–40) ---
+      { id: 21, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'apple'", options: ["🍎", "🍌", "🍊", "🍇"], answer: 0, explain: "'apple' nghĩa là quả táo." },
+      { id: 22, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'dog'", options: ["🐱", "🐶", "🦆", "🐷"], answer: 1, explain: "'dog' nghĩa là con chó." },
+      { id: 23, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'fish'", options: ["🐸", "🐢", "🐟", "🐝"], answer: 2, explain: "'fish' nghĩa là con cá." },
+      { id: 24, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'book'", options: ["✏️", "📏", "🎒", "📖"], answer: 3, explain: "'book' nghĩa là quyển sách." },
+      { id: 25, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'car'", options: ["🚗", "🚲", "🚌", "🚢"], answer: 0, explain: "'car' nghĩa là xe ô tô." },
+      { id: 26, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'umbrella'", options: ["👒", "☂️", "👟", "🧤"], answer: 1, explain: "'umbrella' nghĩa là cái ô/dù." },
+      { id: 27, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'banana'", options: ["🍎", "🍓", "🍌", "🍉"], answer: 2, explain: "'banana' nghĩa là quả chuối." },
+      { id: 28, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'star'", options: ["🌙", "☀️", "☁️", "⭐"], answer: 3, explain: "'star' nghĩa là ngôi sao." },
+      { id: 29, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'train'", options: ["🚂", "🚲", "✈️", "🚗"], answer: 0, explain: "'train' nghĩa là tàu hỏa." },
+      { id: 30, part: 2, level: 1, type: "mcq", prompt: "Đọc từ sau và chọn hình đúng: 'hat'", options: ["👕", "👒", "👖", "🧦"], answer: 1, explain: "'hat' nghĩa là cái mũ." },
+      { id: 31, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn hình phù hợp: 'She is eating an ice cream.'", options: ["👧🥤", "👧🍎", "👧🍦", "👧🍕"], answer: 2, explain: "'eating an ice cream' là đang ăn kem." },
+      { id: 32, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn hình phù hợp: 'The cat is sleeping.'", options: ["🐶🏃", "🐱🍽️", "🐸💧", "🐱💤"], answer: 3, explain: "'The cat is sleeping.' nghĩa là con mèo đang ngủ." },
+      { id: 33, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn hình phù hợp: 'It is a yellow duck.'", options: ["🦆 (vàng)", "🐸 (xanh)", "🐷 (hồng)", "🐻 (nâu)"], answer: 0, explain: "'yellow duck' là con vịt màu vàng." },
+      { id: 34, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn hình phù hợp: 'I have two balloons.'", options: ["🎈", "🎈🎈", "🎈🎈🎈", "🎈🎈🎈🎈"], answer: 1, explain: "'two balloons' là 2 quả bóng bay." },
+      { id: 35, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn hình phù hợp: 'He is reading a book.'", options: ["👦⚽", "👦🚲", "👦📖", "👦🎵"], answer: 2, explain: "'He is reading a book.' là bạn nam đang đọc sách." },
+      { id: 36, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn hình phù hợp: 'Pass me the ruler, please.'", options: ["✏️", "✂️", "🎒", "📏"], answer: 3, explain: "'ruler' là cái thước kẻ." },
+      { id: 37, part: 2, level: 2, type: "mcq", prompt: "Đọc câu sau và chọn từ đúng: 'I like ____.' (chỉ đồ uống)", visual: "🥛", options: ["milk", "kite", "tiger", "bus"], answer: 0, explain: "Hình là ly sữa (milk)." },
+      { id: 38, part: 2, level: 3, type: "mcq", prompt: "Đọc đoạn ngắn: 'My name is Nam. I am seven. I have a red bike.' Hỏi: Nam có đồ vật gì?", options: ["A blue car", "A red bike", "A yellow kite", "A green ball"], answer: 1, explain: "Trong đoạn có câu 'I have a red bike.' (một chiếc xe đạp màu đỏ)." },
+      { id: 39, part: 2, level: 3, type: "mcq", prompt: "Đọc đoạn ngắn: 'There is a pen on the desk.' Hỏi: Cái bút ở đâu?", options: ["Under the chair", "In the bag", "On the desk", "Next to the door"], answer: 2, explain: "'on the desk' nghĩa là ở trên bàn học." },
+      { id: 40, part: 2, level: 3, type: "mcq", prompt: "Chọn câu trả lời phù hợp nhất cho câu hỏi: 'How many apples are there?'", visual: "🍎🍎🍎", options: ["It is red.", "Yes, I do.", "I like apples.", "There are three apples."], answer: 3, explain: "Câu hỏi 'How many...?' hỏi về số lượng, có 3 quả táo → 'There are three apples.'" },
+
+      // --- PHẦN 3: VIẾT (CÂU 41–55) ---
+      { id: 41, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Quả bóng):", visual: "⚽", caption: "_ a l l", accepted: ["b", "ball"], displayAnswer: "b (ball)", explain: "Từ 'ball' (quả bóng) thiếu chữ cái đầu là 'b'." },
+      { id: 42, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Con mèo):", visual: "🐱", caption: "_ a t", accepted: ["c", "cat"], displayAnswer: "c (cat)", explain: "Từ 'cat' (con mèo) thiếu chữ cái 'c'." },
+      { id: 43, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Con chó):", visual: "🐶", caption: "_ o g", accepted: ["d", "dog"], displayAnswer: "d (dog)", explain: "Từ 'dog' (con chó) thiếu chữ cái 'd'." },
+      { id: 44, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Bánh kem):", visual: "🎂", caption: "_ a k e", accepted: ["c", "cake"], displayAnswer: "c (cake)", explain: "Từ 'cake' (bánh kem) thiếu chữ cái 'c'." },
+      { id: 45, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Cái diều):", visual: "🪁", caption: "_ i t e", accepted: ["k", "kite"], displayAnswer: "k (kite)", explain: "Từ 'kite' (cái diều) thiếu chữ cái 'k'." },
+      { id: 46, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Sữa):", visual: "🥛", caption: "_ i l k", accepted: ["m", "milk"], displayAnswer: "m (milk)", explain: "Từ 'milk' (sữa) thiếu chữ cái 'm'." },
+      { id: 47, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Mặt trời):", visual: "☀️", caption: "_ u n", accepted: ["s", "sun"], displayAnswer: "s (sun)", explain: "Từ 'sun' (mặt trời) thiếu chữ cái 's'." },
+      { id: 48, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Con vịt):", visual: "🦆", caption: "_ u c k", accepted: ["d", "duck"], displayAnswer: "d (duck)", explain: "Từ 'duck' (con vịt) thiếu chữ cái 'd'." },
+      { id: 49, part: 3, level: 1, type: "text", prompt: "Điền 1 chữ cái còn thiếu để hoàn thành từ (Cái mũ):", visual: "👒", caption: "_ a t", accepted: ["h", "hat"], displayAnswer: "h (hat)", explain: "Từ 'hat' (cái mũ) thiếu chữ cái 'h'." },
+      { id: 50, part: 3, level: 2, type: "text", prompt: "Nhìn hình và viết từ tiếng Anh (Quả táo):", visual: "🍎", caption: "Gợi ý: 5 chữ cái", accepted: ["apple"], displayAnswer: "apple", explain: "Quả táo trong tiếng Anh viết là 'apple'." },
+      { id: 51, part: 3, level: 2, type: "text", prompt: "Nhìn hình và viết từ tiếng Anh (Bút mực):", visual: "🖊️", caption: "Gợi ý: 3 chữ cái", accepted: ["pen"], displayAnswer: "pen", explain: "Bút mực trong tiếng Anh viết là 'pen'." },
+      { id: 52, part: 3, level: 2, type: "text", prompt: "Nhìn hình và viết từ tiếng Anh (Xe buýt):", visual: "🚌", caption: "Gợi ý: 3 chữ cái", accepted: ["bus"], displayAnswer: "bus", explain: "Xe buýt trong tiếng Anh viết là 'bus'." },
+      { id: 53, part: 3, level: 3, type: "text", prompt: "Sắp xếp các chữ cái thành từ đúng (Con hổ):", visual: "🐯", caption: "g / i / t / e / r", accepted: ["tiger"], displayAnswer: "tiger", explain: "Các chữ cái xếp lại thành 'tiger' (con hổ)." },
+      { id: 54, part: 3, level: 3, type: "text", prompt: "Sắp xếp các chữ cái thành từ đúng (Nước):", visual: "💧", caption: "t / a / w / e / r", accepted: ["water"], displayAnswer: "water", explain: "Các chữ cái xếp lại thành 'water' (nước)." },
+      { id: 55, part: 3, level: 3, type: "text", prompt: "Hoàn thành câu: 'I like ____.' (Nhìn hình và viết tên món ăn):", visual: "🍕", caption: "I like ____.", accepted: ["pizza"], displayAnswer: "pizza", explain: "Hình là bánh pizza → 'I like pizza.'" },
+
+      // --- PHẦN 4: NÓI (CÂU 56–70) ---
+      { id: 56, part: 4, level: 1, type: "mcq", audio: "Hello! How are you?", prompt: "Nghe câu chào và chọn câu đáp lại lịch sự nhất:", options: ["I'm fine, thank you.", "Goodbye!", "It is a cat.", "No, it isn't."], answer: 0, explain: "Khi được hỏi 'How are you?' (Bạn khỏe không?), em đáp 'I'm fine, thank you.'" },
+      { id: 57, part: 4, level: 1, type: "mcq", audio: "What's your name?", prompt: "Nghe câu hỏi và chọn cách trả lời đúng:", options: ["I'm seven.", "My name is Linh.", "Yes, I do.", "It is red."], answer: 1, explain: "'What's your name?' hỏi về tên → 'My name is Linh.'" },
+      { id: 58, part: 4, level: 1, type: "mcq", audio: "Goodbye! See you again.", prompt: "Bạn chào tạm biệt em. Em đáp lại thế nào?", options: ["Good morning!", "Thank you.", "Bye! See you soon.", "I'm fine."], answer: 2, explain: "Đáp lại lời tạm biệt là 'Bye! See you soon.'" },
+      { id: 59, part: 4, level: 1, type: "mcq", audio: "How old are you?", prompt: "Nghe câu hỏi tuổi và chọn câu trả lời phù hợp:", options: ["I'm fine.", "It's a kite.", "My name's Ba.", "I'm seven years old."], answer: 3, explain: "'How old are you?' hỏi tuổi → 'I'm seven years old.'" },
+      { id: 60, part: 4, level: 1, type: "mcq", audio: "Nice to meet you!", prompt: "Khi có bạn mới nói 'Nice to meet you!', em nên nói:", options: ["Nice to meet you, too!", "I like apples.", "It's a dog.", "No, thanks."], answer: 0, explain: "Đáp lại lịch sự: 'Nice to meet you, too!'" },
+      { id: 61, part: 4, level: 2, type: "mcq", audio: "What is this?", prompt: "Chỉ vào tranh và nói câu trả lời đúng:", visual: "🪁", options: ["It is a bike.", "It is a kite.", "It is a ball.", "It is a car."], answer: 1, explain: "Hình là cái diều → 'It is a kite.'" },
+      { id: 62, part: 4, level: 2, type: "mcq", audio: "What animal is it?", prompt: "Chỉ vào tranh và nói tên con vật:", visual: "🐻", options: ["It is a tiger.", "It is a cat.", "It is a bear.", "It is a monkey."], answer: 2, explain: "Hình là con gấu → 'It is a bear.'" },
+      { id: 63, part: 4, level: 2, type: "mcq", audio: "What color is the apple?", prompt: "Chỉ vào tranh và nói màu sắc của quả táo:", visual: "🍎", options: ["It is blue.", "It is black.", "It is green.", "It is red."], answer: 3, explain: "Quả táo màu đỏ → 'It is red.'" },
+      { id: 64, part: 4, level: 2, type: "mcq", audio: "Do you like pizza?", prompt: "Nếu em rất thích bánh pizza, em trả lời thế nào?", visual: "🍕😊", options: ["Yes, I do.", "No, I don't.", "It is a pen.", "Goodbye."], answer: 0, explain: "Trả lời đồng ý với 'Do you like...?' là 'Yes, I do.'" },
+      { id: 65, part: 4, level: 2, type: "mcq", audio: "Where is the ball?", prompt: "Nhìn hình gợi ý: Quả bóng ở bên trong cái hộp.", visual: "📦⚽", options: ["It is on the box.", "It is in the box.", "It is a box.", "There are two boxes."], answer: 1, explain: "'in the box' nghĩa là ở trong hộp." },
+      { id: 66, part: 4, level: 3, type: "text", audio: "Point and say: This is a bike.", prompt: "Luyện nói & gõ lại câu hoàn chỉnh để giới thiệu chiếc xe đạp:", visual: "🚲", caption: "This is a ____.", accepted: ["bike", "this is a bike", "this is a bike."], displayAnswer: "This is a bike.", explain: "Mẫu câu chỉ và nói: 'This is a bike.' (Đây là một chiếc xe đạp)." },
+      { id: 67, part: 4, level: 3, type: "text", audio: "Point and say: I like milk.", prompt: "Luyện nói & gõ lại câu nói em thích sữa:", visual: "🥛", caption: "I like ____.", accepted: ["milk", "i like milk", "i like milk."], displayAnswer: "I like milk.", explain: "Mẫu câu nói sở thích: 'I like milk.' (Mình thích sữa)." },
+      { id: 68, part: 4, level: 3, type: "text", audio: "Point and say: It is a duck.", prompt: "Luyện nói & gõ lại câu giới thiệu con vịt:", visual: "🦆", caption: "It is a ____.", accepted: ["duck", "it is a duck", "it is a duck."], displayAnswer: "It is a duck.", explain: "Mẫu câu: 'It is a duck.' (Đó là một con vịt)." },
+      { id: 69, part: 4, level: 3, type: "text", audio: "Point and say: She is playing.", prompt: "Luyện nói & gõ từ chỉ hành động: Bạn nữ đang cười (happy).", visual: "👧😊", caption: "She is ____.", accepted: ["happy", "she is happy", "she is happy."], displayAnswer: "She is happy.", explain: "Bạn nữ đang vui vẻ: 'She is happy.'" },
+      { id: 70, part: 4, level: 3, type: "text", audio: "Say goodbye to your teacher!", prompt: "Em nói lời tạm biệt cô giáo bằng tiếng Anh:", visual: "👩‍🏫👋", caption: "Ví dụ: Goodbye, teacher!", accepted: ["goodbye", "bye", "goodbye teacher", "goodbye, teacher", "goodbye, teacher!", "bye teacher", "bye, teacher!"], displayAnswer: "Goodbye, teacher!", explain: "Lời chào tạm biệt lịch sự với cô giáo là 'Goodbye, teacher!'" }
+    ];
+
+    const PART_NAMES = {
+      1: "Phần 1: Nghe hiểu",
+      2: "Phần 2: Đọc hiểu",
+      3: "Phần 3: Viết",
+      4: "Phần 4: Nói"
+    };
+
+    const LEVEL_INFO = {
+      1: { name: "Mức 1: Nhận biết", cls: "badge-lvl-1" },
+      2: { name: "Mức 2: Kết nối", cls: "badge-lvl-2" },
+      3: { name: "Mức 3: Vận dụng", cls: "badge-lvl-3" }
+    };
+
+    const LETTERS = ["A", "B", "C", "D"];
+    const TOTAL_TIME_SEC = 40 * 60; // 40 phút
+
+    /* ==========================================================================
+       TRẠNG THÁI ỨNG DỤNG (STATE)
+       ========================================================================== */
+    let studentName = "";
+    let currentIndex = 0;
+    let userAnswers = new Array(QUESTIONS.length).fill(null);
+    let timeRemaining = TOTAL_TIME_SEC;
+    let timerInterval = null;
+    let progressInterval = null;
+    let currentFilter = "all";
+    let examFinished = false;
+    let timeSpentSec = 0;
+
+    /* ==========================================================================
+       HÀM TIỆN ÍCH CHUNG
+       ========================================================================== */
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      setTimeout(() => toast.classList.add("hidden"), 2500);
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function normalizeText(str) {
+      if (typeof str !== "string") return "";
+      return str.trim().toLowerCase().replace(/\s+/g, " ");
+    }
+
+    function isQuestionAnswered(idx) {
+      const val = userAnswers[idx];
+      if (val === null || val === undefined) return false;
+      if (typeof val === "string") return val.trim().length > 0;
+      return true;
+    }
+
+    function isQuestionCorrect(idx) {
+      const q = QUESTIONS[idx];
+      const val = userAnswers[idx];
+      if (!isQuestionAnswered(idx)) return false;
+      if (q.type === "mcq") return val === q.answer;
+      if (q.type === "text") {
+        const cleaned = normalizeText(val);
+        return q.accepted.some(a => normalizeText(a) === cleaned);
+      }
+      return false;
+    }
+
+    /* ==========================================================================
+       WEB SPEECH API (PHÁT ÂM THANH TIẾNG ANH)
+       ========================================================================== */
+    function stopSpeech() {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      if (progressInterval) {
+        clearInterval(progressInterval);
+        progressInterval = null;
+      }
+      document.getElementById("audio-bar-fill").style.width = "0%";
+      document.getElementById("audio-status").textContent = "Đã dừng phát âm thanh.";
+    }
+
+    function speakText(text, rate = 0.95) {
+      stopSpeech();
+      const statusEl = document.getElementById("audio-status");
+      const barEl = document.getElementById("audio-bar-fill");
+
+      if (!("speechSynthesis" in window)) {
+        statusEl.textContent = "Trình duyệt chưa hỗ trợ giọng đọc tự động. Em có thể nhờ cô giáo đọc giúp câu này.";
+        return;
+      }
+
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "en-US";
+      utter.rate = rate;
+
+      const voices = window.speechSynthesis.getVoices();
+      const enVoice = voices.find(v => v.lang.startsWith("en-GB")) || voices.find(v => v.lang.startsWith("en-US")) || voices.find(v => v.lang.startsWith("en"));
+      if (enVoice) utter.voice = enVoice;
+
+      let pct = 5;
+      barEl.style.width = "5%";
+      statusEl.textContent = rate < 0.85 ? "🐢 Đang đọc chậm..." : "🔊 Đang phát âm thanh...";
+
+      utter.onstart = () => {
+        progressInterval = setInterval(() => {
+          pct = Math.min(pct + 8, 92);
+          barEl.style.width = pct + "%";
+        }, 250);
+      };
+
+      utter.onend = () => {
+        if (progressInterval) clearInterval(progressInterval);
+        barEl.style.width = "100%";
+        statusEl.textContent = "✅ Đã nghe xong. Em có thể bấm 'Nghe' lại nếu cần.";
+      };
+
+      utter.onerror = () => {
+        if (progressInterval) clearInterval(progressInterval);
+        barEl.style.width = "0%";
+        statusEl.textContent = "Không phát được âm thanh. Em hãy thử bấm lại nhé.";
+      };
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    /* ==========================================================================
+       ĐỒNG HỒ ĐẾM NGƯỢC
+       ========================================================================== */
+    function startTimer() {
+      timeRemaining = TOTAL_TIME_SEC;
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        timeRemaining--;
+        updateTimerDisplay();
+        if (timeRemaining <= 0) {
+          clearInterval(timerInterval);
+          showToast("⏰ Hết giờ! Hệ thống đang tự động nộp bài...");
+          finishExam();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const box = document.getElementById("timer-box");
+      const text = document.getElementById("timer-text");
+      text.textContent = formatTime(Math.max(0, timeRemaining));
+      if (timeRemaining <= 300) {
+        box.classList.add("warning");
+      } else {
+        box.classList.remove("warning");
+      }
+    }
+
+    /* ==========================================================================
+       HIỂN THỊ PHIẾU 70 CÂU HỎI & CÂU HỎI HIỆN TẠI
+       ========================================================================== */
+    function renderGrid() {
+      const grid = document.getElementById("question-grid");
+      grid.innerHTML = "";
+      let answeredCount = 0;
+
+      QUESTIONS.forEach((q, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "q-pill";
+        btn.textContent = q.id;
+        if (isQuestionAnswered(idx)) {
+          btn.classList.add("answered");
+          answeredCount++;
+        }
+        if (idx === currentIndex) {
+          btn.classList.add("current");
+        }
+        btn.addEventListener("click", () => {
+          stopSpeech();
+          currentIndex = idx;
+          renderQuestion();
+        });
+        grid.appendChild(btn);
+      });
+
+      document.getElementById("progress-summary").textContent = `Đã làm: ${answeredCount} / ${QUESTIONS.length} câu`;
+    }
+
+    function renderQuestion() {
+      const q = QUESTIONS[currentIndex];
+      const lvl = LEVEL_INFO[q.level];
+
+      document.getElementById("q-part-badge").textContent = PART_NAMES[q.part];
+      const lvlBadge = document.getElementById("q-level-badge");
+      lvlBadge.textContent = lvl.name;
+      lvlBadge.className = `badge ${lvl.cls}`;
+      document.getElementById("q-number-label").textContent = `Câu ${q.id} / ${QUESTIONS.length}`;
+      document.getElementById("q-prompt").textContent = q.prompt;
+
+      // Hình minh họa emoji
+      const visualBox = document.getElementById("q-visual");
+      if (q.visual) {
+        visualBox.classList.remove("hidden");
+        document.getElementById("q-emoji").textContent = q.visual;
+        document.getElementById("q-visual-caption").textContent = q.caption || "";
+      } else {
+        visualBox.classList.add("hidden");
+      }
+
+      // Trình phát âm thanh cho phần Nghe & Nói
+      const audioPanel = document.getElementById("audio-panel");
+      if (q.audio) {
+        audioPanel.classList.remove("hidden");
+        document.getElementById("audio-bar-fill").style.width = "0%";
+        document.getElementById("audio-status").textContent = "Bấm nút \"Nghe\" để phát âm thanh tiếng Anh.";
+      } else {
+        audioPanel.classList.add("hidden");
+      }
+
+      // Hiển thị trắc nghiệm hoặc ô tự luận
+      const optsContainer = document.getElementById("options-container");
+      const textContainer = document.getElementById("text-answer-container");
+      const textInput = document.getElementById("text-answer-input");
+      const speakingHint = document.getElementById("speaking-hint");
+
+      if (q.type === "mcq") {
+        optsContainer.classList.remove("hidden");
+        textContainer.classList.add("hidden");
+        optsContainer.innerHTML = "";
+        q.options.forEach((optText, optIdx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-btn";
+          if (userAnswers[currentIndex] === optIdx) {
+            btn.classList.add("selected");
+          }
+          btn.innerHTML = `<span class="option-letter">${LETTERS[optIdx]}</span><span>${optText}</span>`;
+          btn.addEventListener("click", () => {
+            userAnswers[currentIndex] = optIdx;
+            renderQuestion();
+          });
+          optsContainer.appendChild(btn);
+        });
+      } else {
+        optsContainer.classList.add("hidden");
+        textContainer.classList.remove("hidden");
+        textInput.value = userAnswers[currentIndex] || "";
+        if (q.part === 4) {
+          speakingHint.classList.remove("hidden");
+          speakingHint.textContent = "💡 Gợi ý: Em hãy bấm 'Nghe' để nghe mẫu, đọc to thành tiếng, sau đó gõ câu trả lời vào ô trên nhé!";
+        } else {
+          speakingHint.classList.add("hidden");
+        }
+      }
+
+      document.getElementById("btn-prev").disabled = currentIndex === 0;
+      document.getElementById("btn-next").disabled = currentIndex === QUESTIONS.length - 1;
+
+      renderGrid();
+    }
+
+    /* ==========================================================================
+       NỘP BÀI & CHẤM ĐIỂM
+       ========================================================================== */
+    function requestSubmit() {
+      const blankCount = QUESTIONS.filter((_, idx) => !isQuestionAnswered(idx)).length;
+      const modal = document.getElementById("confirm-modal");
+      const msg = document.getElementById("confirm-message");
+      if (blankCount > 0) {
+        msg.textContent = `Em còn ${blankCount} câu chưa trả lời. Em vẫn muốn nộp bài ngay chứ?`;
+      } else {
+        msg.textContent = "Em đã trả lời đầy đủ 70 câu hỏi. Em có muốn nộp bài ngay không?";
+      }
+      modal.classList.remove("hidden");
+    }
+
+    function finishExam() {
+      if (examFinished) return;
+      examFinished = true;
+      stopSpeech();
+      if (timerInterval) clearInterval(timerInterval);
+      timeSpentSec = TOTAL_TIME_SEC - Math.max(0, timeRemaining);
+
+      document.getElementById("confirm-modal").classList.add("hidden");
+      document.getElementById("exam-screen").classList.add("hidden");
+      document.getElementById("result-screen").classList.remove("hidden");
+
+      renderResults();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function calculateStats() {
+      let correct = 0, wrong = 0, blank = 0;
+      const lvlStats = {
+        1: { total: 0, correct: 0 },
+        2: { total: 0, correct: 0 },
+        3: { total: 0, correct: 0 }
+      };
+
+      QUESTIONS.forEach((q, idx) => {
+        lvlStats[q.level].total++;
+        if (!isQuestionAnswered(idx)) {
+          blank++;
+        } else if (isQuestionCorrect(idx)) {
+          correct++;
+          lvlStats[q.level].correct++;
+        } else {
+          wrong++;
+        }
+      });
+
+      const score10 = ((correct / QUESTIONS.length) * 10).toFixed(1);
+      return { correct, wrong, blank, score10, lvlStats };
+    }
+
+    function renderResults() {
+      const stats = calculateStats();
+      document.getElementById("result-student-heading").textContent = `Kết quả của: ${studentName}`;
+      document.getElementById("result-time-info").textContent = `Thời gian làm bài: ${formatTime(timeSpentSec)} · Hoàn thành lúc ${new Date().toLocaleTimeString("vi-VN")}`;
+      document.getElementById("score-value").textContent = stats.score10;
+      document.getElementById("stat-correct").textContent = stats.correct;
+      document.getElementById("stat-wrong").textContent = stats.wrong;
+      document.getElementById("stat-blank").textContent = stats.blank;
+
+      const breakdown = document.getElementById("level-breakdown");
+      breakdown.innerHTML = `
+        <span class="level-chip">Mức 1 (Nhận biết): ${stats.lvlStats[1].correct}/${stats.lvlStats[1].total}</span>
+        <span class="level-chip">Mức 2 (Kết nối): ${stats.lvlStats[2].correct}/${stats.lvlStats[2].total}</span>
+        <span class="level-chip">Mức 3 (Vận dụng): ${stats.lvlStats[3].correct}/${stats.lvlStats[3].total}</span>
+      `;
+
+      renderReviewList();
+    }
+
+    function renderReviewList() {
+      const list = document.getElementById("review-list");
+      list.innerHTML = "";
+
+      QUESTIONS.forEach((q, idx) => {
+        const answered = isQuestionAnswered(idx);
+        const correct = isQuestionCorrect(idx);
+
+        if (currentFilter === "wrong" && correct) return;
+
+        const card = document.createElement("div");
+        card.className = "review-card " + (correct ? "is-correct" : answered ? "is-wrong" : "is-blank");
+
+        const statusClass = correct ? "status-correct" : answered ? "status-wrong" : "status-blank";
+        const statusText = correct ? "✅ Đúng" : answered ? "❌ Sai" : "⚪ Bỏ trống";
+
+        const studentAnsDisplay = !answered
+          ? "(Chưa trả lời)"
+          : q.type === "mcq"
+            ? `${LETTERS[userAnswers[idx]]}. ${q.options[userAnswers[idx]]}`
+            : userAnswers[idx];
+
+        const correctAnsDisplay = q.type === "mcq"
+          ? `${LETTERS[q.answer]}. ${q.options[q.answer]}`
+          : q.displayAnswer;
+
+        card.innerHTML = `
+          <div class="review-header">
+            <div class="badges-group">
+              <strong>Câu ${q.id}</strong>
+              <span class="badge badge-part">${PART_NAMES[q.part]}</span>
+              <span class="badge ${LEVEL_INFO[q.level].cls}">${LEVEL_INFO[q.level].name}</span>
+            </div>
+            <span class="review-status ${statusClass}">${statusText}</span>
+          </div>
+          <div style="font-weight: 700; margin-bottom: 6px;">${q.prompt} ${q.visual ? q.visual : ""}</div>
+          <div class="review-answers">
+            <div><strong>Em chọn/viết:</strong> ${studentAnsDisplay}</div>
+            <div><strong>Đáp án đúng:</strong> <span style="color:#065f46;font-weight:700;">${correctAnsDisplay}</span></div>
+          </div>
+          <div class="review-explain">💡 <strong>Giải thích:</strong> ${q.explain}</div>
+        `;
+        list.appendChild(card);
+      });
+
+      if (list.children.length === 0) {
+        list.innerHTML = `<div class="review-card is-correct" style="text-align:center;">🎉 Tuyệt vời! Em không có câu nào sai hoặc bỏ trống.</div>`;
+      }
+    }
+
+    function buildReportText() {
+      const stats = calculateStats();
+      let lines = [
+        "=== KẾT QUẢ BÀI THI THỬ TIẾNG ANH LỚP 2 (PRE-A1) ===",
+        `Đề thi: Đề 01 · Ôn tập tiếng Anh lớp 2 · Thông tư 27`,
+        `Họ và tên học sinh: ${studentName}`,
+        `Thời gian làm bài: ${formatTime(timeSpentSec)}`,
+        `Điểm số: ${stats.score10} / 10 điểm`,
+        `Số câu đúng: ${stats.correct} | Sai: ${stats.wrong} | Bỏ trống: ${stats.blank}`,
+        `Mức 1 (Nhận biết): ${stats.lvlStats[1].correct}/${stats.lvlStats[1].total}`,
+        `Mức 2 (Kết nối): ${stats.lvlStats[2].correct}/${stats.lvlStats[2].total}`,
+        `Mức 3 (Vận dụng): ${stats.lvlStats[3].correct}/${stats.lvlStats[3].total}`,
+        "----------------------------------------",
+        "CHI TIẾT BÀI LÀM:"
+      ];
+
+      QUESTIONS.forEach((q, idx) => {
+        const answered = isQuestionAnswered(idx);
+        const correct = isQuestionCorrect(idx);
+        const stuAns = !answered ? "Bỏ trống" : q.type === "mcq" ? `${LETTERS[userAnswers[idx]]}` : userAnswers[idx];
+        const corAns = q.type === "mcq" ? LETTERS[q.answer] : q.displayAnswer;
+        lines.push(`Câu ${q.id}: ${correct ? "ĐÚNG" : "SAI/TRỐNG"} | Em: ${stuAns} | Đáp án: ${corAns}`);
+      });
+
+      return lines.join("\n");
+    }
+
+    /* ==========================================================================
+       GẮN SỰ KIỆN GIAO DIỆN
+       ========================================================================== */
+    document.getElementById("btn-start").addEventListener("click", () => {
+      const input = document.getElementById("student-name");
+      const err = document.getElementById("name-error");
+      const val = input.value.trim();
+      if (!val) {
+        err.style.display = "block";
+        input.focus();
+        return;
+      }
+      err.style.display = "none";
+      studentName = val;
+      document.getElementById("display-student-name").textContent = studentName;
+      document.getElementById("start-screen").classList.add("hidden");
+      document.getElementById("exam-screen").classList.remove("hidden");
+      currentIndex = 0;
+      renderQuestion();
+      startTimer();
+    });
+
+    document.getElementById("btn-audio-play").addEventListener("click", () => {
+      const q = QUESTIONS[currentIndex];
+      if (q && q.audio) speakText(q.audio, 0.95);
+    });
+
+    document.getElementById("btn-audio-slow").addEventListener("click", () => {
+      const q = QUESTIONS[currentIndex];
+      if (q && q.audio) speakText(q.audio, 0.65);
+    });
+
+    document.getElementById("btn-audio-stop").addEventListener("click", stopSpeech);
+
+    document.getElementById("text-answer-input").addEventListener("input", (e) => {
+      userAnswers[currentIndex] = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById("btn-prev").addEventListener("click", () => {
+      if (currentIndex > 0) {
+        stopSpeech();
+        currentIndex--;
+        renderQuestion();
+      }
+    });
+
+    document.getElementById("btn-next").addEventListener("click", () => {
+      if (currentIndex < QUESTIONS.length - 1) {
+        stopSpeech();
+        currentIndex++;
+        renderQuestion();
+      }
+    });
+
+    document.getElementById("btn-submit-inline").addEventListener("click", requestSubmit);
+    document.getElementById("btn-submit-side").addEventListener("click", requestSubmit);
+
+    document.getElementById("btn-modal-cancel").addEventListener("click", () => {
+      document.getElementById("confirm-modal").classList.add("hidden");
+    });
+
+    document.getElementById("btn-modal-confirm").addEventListener("click", finishExam);
+
+    document.getElementById("filter-all").addEventListener("click", () => {
+      currentFilter = "all";
+      document.getElementById("filter-all").className = "btn btn-primary";
+      document.getElementById("filter-wrong").className = "btn btn-outline";
+      renderReviewList();
+    });
+
+    document.getElementById("filter-wrong").addEventListener("click", () => {
+      currentFilter = "wrong";
+      document.getElementById("filter-wrong").className = "btn btn-primary";
+      document.getElementById("filter-all").className = "btn btn-outline";
+      renderReviewList();
+    });
+
+    document.getElementById("btn-download").addEventListener("click", () => {
+      const content = buildReportText();
+      const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `Ket_qua_TiengAnh2_${studentName.replace(/\s+/g, "_")}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("💾 Đã tải tệp kết quả (.txt)!");
+    });
+
+    document.getElementById("btn-copy").addEventListener("click", () => {
+      const content = buildReportText();
+      const ta = document.createElement("textarea");
+      ta.value = content;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast("📋 Đã sao chép kết quả vào bộ nhớ tạm!");
+    });
+
+    document.getElementById("btn-print").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("btn-retry").addEventListener("click", () => {
+      userAnswers = new Array(QUESTIONS.length).fill(null);
+      examFinished = false;
+      currentIndex = 0;
+      currentFilter = "all";
+      document.getElementById("result-screen").classList.add("hidden");
+      document.getElementById("exam-screen").classList.remove("hidden");
+      renderQuestion();
+      startTimer();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
