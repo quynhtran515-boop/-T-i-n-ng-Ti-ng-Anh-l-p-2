@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài năng Tiếng Anh Lớp 2</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #475569;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+        .grid-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 12px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 10px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+        }
+        .btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🏆 TÀI NĂNG TIẾNG ANH LỚP 2 🏆</h1>
+    <p>Chọn đề thi bên dưới để bắt đầu làm bài</p>
+    <div class="grid-buttons" id="exam-list"></div>
+</div>
+
+<script>
+    const examList = document.getElementById('exam-list');
+    // Tự động tạo 100 nút từ Đề 1 đến Đề 100
+    for (let i = 1; i <= 100; i++) {
+        const button = document.createElement('a');
+        button.href = `de${i}.html`;
+        button.className = 'btn';
+        button.textContent = `Đề ${i}`;
+        examList.appendChild(button);
+    }
+</script>
+
+</body>
+</html>
